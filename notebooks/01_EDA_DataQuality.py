@@ -9,13 +9,8 @@
 # MAGIC %md
 # MAGIC What is lifetime value, anyway?
 # MAGIC
-# MAGIC Lifetime value—also called customer lifetime value (CLTV) or lifetime
-# MAGIC customer value (LCV)—tells us the monetary value of any single
-# MAGIC customer relationship, based on the individual shopper's future
-# MAGIC purchases.
-# MAGIC Simply put, LTV is a measure of how much revenue a business can
-# MAGIC expect to generate from any given shopper throughout their
-# MAGIC "lifetime" as a customer.
+# MAGIC Lifetime value—also called customer lifetime value (CLTV) or lifetime customer value (LCV)—tells us the monetary value of any single customer relationship, based on the individual shopper's future purchases.\
+# MAGIC Simply put, LTV is a measure of how much revenue a business can expect to generate from any given shopper throughout their "lifetime" as a customer.
 
 # COMMAND ----------
 
@@ -164,4 +159,5 @@ df_clean.show()
 # MAGIC     
 
 # COMMAND ----------
+
 
